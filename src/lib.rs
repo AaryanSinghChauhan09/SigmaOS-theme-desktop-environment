@@ -1,10 +1,10 @@
-// SPDX-License-Identifier: MIT OR Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-theme-desktop-environment — Desktop-shell theme (Cinnamon-style).
 //!
 //! Provides desktop shell styling models: panel dimensions, workspace indicator layout,
 //! Catppuccin Mocha color tokens, window decorations, and theme stylesheet generation.
 //!
-//! Inspired by Omarchy's coherent Wayland aesthetic, Hyprland's rounded borders & blur,
+//! SigmaOS-native component's coherent Wayland aesthetic, Hyprland's rounded borders & blur,
 //! and Catppuccin Mocha's warm dark palette.
 //!
 //! Principles: clamp-bounded dimensions, pure `std`, zero `unsafe`.
