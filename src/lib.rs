@@ -86,9 +86,10 @@ impl Default for ShellThemeConfig {
 
 impl ShellThemeConfig {
     pub fn new(name: impl Into<String>) -> Self {
-        let mut s = Self::default();
-        s.name = name.into();
-        s
+        Self {
+            name: name.into(),
+            ..Default::default()
+        }
     }
 
     pub fn set_panel_height(&mut self, height: u32) -> Result<(), ShellThemeError> {
