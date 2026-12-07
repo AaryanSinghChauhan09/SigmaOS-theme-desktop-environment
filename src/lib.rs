@@ -26,9 +26,13 @@ pub enum ShellThemeError {
 impl fmt::Display for ShellThemeError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
-            Self::InvalidPanelHeight(h) => write!(f, "panel height {h}px out of bounds (20..=120px)"),
+            Self::InvalidPanelHeight(h) => {
+                write!(f, "panel height {h}px out of bounds (20..=120px)")
+            }
             Self::InvalidOpacity(o) => write!(f, "opacity {o}% out of bounds (0..=100%)"),
-            Self::InvalidBorderRadius(r) => write!(f, "border radius {r}px out of bounds (0..=48px)"),
+            Self::InvalidBorderRadius(r) => {
+                write!(f, "border radius {r}px out of bounds (0..=48px)")
+            }
             Self::InvalidThemeVariant(v) => write!(f, "unrecognized theme variant: '{v}'"),
         }
     }
@@ -205,6 +209,9 @@ mod tests {
         // Arrange
         let err = ShellThemeError::InvalidPanelHeight(15);
         // Act & Assert
-        assert_eq!(format!("{err}"), "panel height 15px out of bounds (20..=120px)");
+        assert_eq!(
+            format!("{err}"),
+            "panel height 15px out of bounds (20..=120px)"
+        );
     }
 }
