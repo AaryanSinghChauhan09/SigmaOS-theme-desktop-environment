@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-desktop-environment-maintenance
-description: Maintain SigmaOS-theme-desktop-environment (system): Desktop-shell theme (Cinnamon-style)
+description: "Maintain SigmaOS-theme-desktop-environment (system): Desktop-shell theme (Cinnamon-style)"
 ---
 
 # SigmaOS-theme-desktop-environment Maintenance & Parity Skill
