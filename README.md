@@ -3,7 +3,7 @@
 - **Description:** Desktop-shell theme (Cinnamon-style)
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~353 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-theme-desktop-environment`
 
 ## CLI
