@@ -4,6 +4,7 @@
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~353 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `sigmaos-theme-desktop-environment`
 
 ## CLI
 
