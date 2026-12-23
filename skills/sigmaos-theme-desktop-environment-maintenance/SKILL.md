@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-theme-desktop-environment` code, test
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 4 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-theme-desktop-environment" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
